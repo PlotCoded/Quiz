@@ -1,0 +1,113 @@
+Unnamed: 0,Time,Marks,Randomize,Option Type,Text Question,Image Question,Hint,Solution Text,Solution Image,Options,Answer
+0.0,00:00:11,1,False,Without Options,"Why use compression?
+",Pictures/AddImage.jpg,,,Pictures/AddImage.jpg,"('', '', '', '')","- Reduces storage space especially during the 
+transmission of data over the internet
+- Reduce buffering
+"
+,00:00:11,1,False,Without Options,"What is buffering?
+",Pictures/AddImage.jpg,,,Pictures/AddImage.jpg,"('', '', '', '')","This is the downloading of date to a temporary 
+storage while it is being moved from one place to 
+another
+"
+,00:00:11,1,False,Without Options,"How does lossy compression?
+",Pictures/AddImage.jpg,,"Works by removing permanently non-essential information/data from the file
+",Pictures/AddImage.jpg,"('', '', '', '')","
+"
+,00:00:11,1,False,Without Options,"One disadvantage of loosy compression?
+",Pictures/AddImage.jpg,,,Pictures/AddImage.jpg,"('', '', '', '')","Loss of quality, accuracy and information of file
+"
+,00:00:11,1,False,Without Options,"What is loseless compression?
+",Pictures/AddImage.jpg,,,Pictures/AddImage.jpg,"('', '', '', '')","Compression the removes repeated data and 
+summarizes pattern of data to reduce file size
+"
+,00:00:11,1,False,Without Options,"What is Run Length Encoding?
+",Pictures/AddImage.jpg,,,Pictures/AddImage.jpg,"('', '', '', '')","Summarizes consecutive pattern of the same data 
+by recording each data value with it frequency in 
+the file
+"
+,00:00:11,1,False,Without Options,"Dictionary-based compression, what is this?
+",Pictures/AddImage.jpg,,"- Scans for repeated pattern of data
+- Stores them in a lookup table alongside a short binary index code
+- And this repeated in the original file is replaced with this binary index code
+",Pictures/AddImage.jpg,"('', '', '', '')","
+"
+,00:00:11,1,False,Without Options,"What is encryption?
+",Pictures/AddImage.jpg,,"- Scans for repeated pattern of data
+- Stores them in a lookup table alongside a short binary index code
+- And this repeated in the original file is replaced with this binary index code
+",Pictures/AddImage.jpg,"('', '', '', '')","The transformation of data from one form to 
+another where unauthorized third parties cannot
+understand the it
+"
+,00:00:11,1,False,Without Options,"What is the plaintext?
+
+",Pictures/AddImage.jpg,,,Pictures/AddImage.jpg,"('', '', '', '')","Original data
+
+"
+,00:00:11,1,False,Without Options,"What is ciphertext?
+
+",Pictures/AddImage.jpg,,,Pictures/AddImage.jpg,"('', '', '', '')","The encrypted form ofthe original data
+
+"
+,00:00:11,1,False,Without Options,"What is the cipher?
+
+",Pictures/AddImage.jpg,,,Pictures/AddImage.jpg,"('', '', '', '')","The encryption method
+
+"
+,00:00:11,1,False,Without Options,"What is the key?
+
+",Pictures/AddImage.jpg,,,Pictures/AddImage.jpg,"('', '', '', '')","Secret information to lock or unlock the message
+
+"
+,00:00:11,1,False,Without Options,"What is caesar cipher?
+",Pictures/AddImage.jpg,,"- Scans for repeated pattern of data
+- Stores them in a lookup table alongside a short binary index code
+- And this repeated in the original file is replaced with this binary index code
+",Pictures/AddImage.jpg,"('', '', '', '')","Letters shifted by an amount determined by a key
+"
+,00:00:11,1,False,Without Options,"3 features of the one-time pad?
+
+",Pictures/AddImage.jpg,,"- Scans for repeated pattern of data
+- Stores them in a lookup table alongside a short binary index code
+- And this repeated in the original file is replaced with this binary index code
+",Pictures/AddImage.jpg,"('', '', '', '')","- Equal or longer in characters than the plaintext
+- Used only once
+- Random
+
+"
+,00:00:11,1,False,Without Options,"Symmetric (private key) encrytion, what is this?
+",Pictures/AddImage.jpg,,"- Scans for repeated pattern of data
+- Stores them in a lookup table alongside a short binary index code
+- And this repeated in the original file is replaced with this binary index code
+",Pictures/AddImage.jpg,"('', '', '', '')","Encryption where one uses the same key to encrypt
+and decrypt data
+"
+,00:00:11,1,False,Without Options,"Asymmetric (public key) encryption, what is this?
+",Pictures/AddImage.jpg,,"- Scans for repeated pattern of data
+- Stores them in a lookup table alongside a short binary index code
+- And this repeated in the original file is replaced with this binary index code
+",Pictures/AddImage.jpg,"('', '', '', '')","- Uses two seperate but related keys
+- Public key used by the sender to encrypt the 
+message. Cannot decrypt the message
+- and private key to decrypt the message known 
+only by you
+"
+,00:00:11,1,False,Without Options,"What is hashing?
+",Pictures/AddImage.jpg,,"- Scans for repeated pattern of data
+- Stores them in a lookup table alongside a short binary index code
+- And this repeated in the original file is replaced with this binary index code
+",Pictures/AddImage.jpg,"('', '', '', '')","Algorithm to transform data into something else
+"
+,00:00:11,1,False,Without Options,"Two uses of hashing?
+",Pictures/AddImage.jpg,,"- Scans for repeated pattern of data
+- Stores them in a lookup table alongside a short binary index code
+- And this repeated in the original file is replaced with this binary index code
+",Pictures/AddImage.jpg,"('', '', '', '')","- Saving and checking passwords
+- Generating address on disk for storing data
+"
+,00:00:11,1,False,Without Options,"Advantage of hashing?
+",Pictures/AddImage.jpg,,"- Scans for repeated pattern of data
+- Stores them in a lookup table alongside a short binary index code
+- And this repeated in the original file is replaced with this binary index code
+",Pictures/AddImage.jpg,"('', '', '', '')","One way and can't be reversed
+"
